@@ -23,8 +23,8 @@
       {
         "version": "2.6.2",
         "title": "Husky AI",
-        "thumbnail": "./public/content/images/thumbnail.jpg",
-        "diagramType": "TML",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "diagramType": "STRIDE",
         "id": 0,
         "cells": [
           {
@@ -2530,10 +2530,20 @@
             "id": "third-party-tools-web-server",
             "zIndex": 22
           }
-        ]
+        ],
+        "placeholder": "New STRIDE diagram description"
+      },
+      {
+        "id": 1,
+        "title": "New PLOT4ai diagram",
+        "diagramType": "PLOT4ai",
+        "placeholder": "New PLOT4ai diagram description",
+        "thumbnail": "./public/content/images/thumbnail.plot4ai.jpg",
+        "version": "2.6.2",
+        "cells": []
       }
     ],
-    "diagramTop": 1,
+    "diagramTop": 2,
     "reviewer": "",
     "threatTop": 8
   },
