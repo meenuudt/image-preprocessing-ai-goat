@@ -1,0 +1,28 @@
+{
+  "version": "2.6.2",
+  "release_version": "v1",
+  "released_at": "",
+  "summary": {
+    "title": "Chatbot ",
+    "owner": "Meenu",
+    "description": "MegaCorp is a large online retail and financial-services company. Six months ago it launched \"MegaAssist\", a customer-facing AI chatbot on its website and mobile app. Customers use it to ask about orders, refunds, product details and account policies. MegaAssist now handles more than 50,000 conversations a day, and leadership wants to expand it.\nMegaAssist runs on a large language model (LLM) connected to MegaCorp's internal knowledge base through a retrieval-augmented generation (RAG) pipeline. Before answering, it searches company documents (policies, FAQs, product manuals) and gives the relevant parts to the LLM. Every conversation is saved, and past chats are regularly used to fine-tune the model so it sounds more like MegaCorp.\n",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "New STRIDE diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Aniket",
+    "threatTop": 0
+  }
+}
